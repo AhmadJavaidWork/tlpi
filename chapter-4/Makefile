@@ -12,6 +12,11 @@ copy:
 copy.o:
 	./copy.o $(ARGS)
 
+4-1:
+	$(CC) exercises/4-1.c -o exercises/4-1.o $(error_functions)
+4-1.o:
+	./exercises/4-1.o $(ARGS)
+
 4-2:
 	$(CC) exercises/4-2.c -o exercises/4-2.o $(error_functions)
 4-2.o:
@@ -22,4 +27,4 @@ write_with_holes:
 write_with_holes.o:
 	./exercises/write_with_holes.o
 
-.PHONY: seek_io seek_io.o copy copy.o 4-2 4-2.o write_with_holes write_with_holes.o
+.PHONY: seek_io seek_io.o copy copy.o 4-1 4-1.o 4-2 4-2.o write_with_holes write_with_holes.o
