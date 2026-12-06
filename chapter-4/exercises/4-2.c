@@ -1,7 +1,5 @@
 #include "../../lib/tlpi_hdr.h"
 #include <fcntl.h>
-#include <stdlib.h>
-#include <unistd.h>
 
 int main(int argc, char *argv[]) {
     int inputFd, outputFd;
