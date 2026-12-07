@@ -12,4 +12,9 @@ t_readv:
 t_readv.o:
 	./t_readv.o $(ARGS)
 
-.PHONY: dup_fd dup_fd.o t_readv t_readv.o
+create_file:
+	$(CC) create_file.c -o create_file.o $(error_functions) $(get_num)
+create_file.o:
+	./create_file.o $(ARGS)
+
+.PHONY: dup_fd dup_fd.o t_readv t_readv.o create_file create_file.o
