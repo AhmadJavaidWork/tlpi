@@ -8,7 +8,7 @@ int main(int argc, char *argv[]) {
     ssize_t numRead, holeSize = 0;
     char buf[1024];
 
-    if (argc < 3 || strcmp(argv[1], "--help") == 0) {
+    if (argc != 3 || strcmp(argv[1], "--help") == 0) {
         usageErr("%s input-file output-file\n", argv[0]);
     }
 
