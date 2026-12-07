@@ -5,7 +5,7 @@ int main(int argc, char *argv[]) {
     int firstFd, secondFd, thirdFd, fourthFd, firstBytesRead;
     char firstBuf[12];
 
-    if (argc < 2 || strcmp(argv[1], "--help") == 0) {
+    if (argc != 2 || strcmp(argv[1], "--help") == 0) {
         usageErr("%s file\n", argv[0]);
     }
 
