@@ -7,4 +7,9 @@ dup_fd:
 dup_fd.o:
 	./dup_fd.o $(ARGS)
 
-.PHONY: dup_fd dup_fd.o
+t_readv:
+	$(CC) t_readv.c -o t_readv.o $(error_functions)
+t_readv.o:
+	./t_readv.o $(ARGS)
+
+.PHONY: dup_fd dup_fd.o t_readv t_readv.o
