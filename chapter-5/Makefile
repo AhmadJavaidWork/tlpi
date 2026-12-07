@@ -17,4 +17,13 @@ create_file:
 create_file.o:
 	./create_file.o $(ARGS)
 
-.PHONY: dup_fd dup_fd.o t_readv t_readv.o create_file create_file.o
+open_large_file:
+	$(CC) open_large_file.c -o open_large_file.o $(error_functions)
+open_large_file-32:
+	$(CC) open_large_file.c -o open_large_file.o -m32 $(error_functions)
+open_large_file-lfs:
+	$(CC) open_large_file.c -o open_large_file.o -m32 -D_FILE_OFFSET_BITS=64 $(error_functions)
+open_large_file.o:
+	./open_large_file.o $(ARGS)
+
+.PHONY: dup_fd dup_fd.o t_readv t_readv.o create_file create_file.o open_large_file open_large_file.o
