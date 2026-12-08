@@ -27,3 +27,6 @@ int main(int argc, char *argv[]) {
 
     exit(EXIT_SUCCESS);
 }
+
+/* The data is always written to the end of the file because with O_APPEND flag
+   the kernel always seek to the end of the file and then writes the data */
