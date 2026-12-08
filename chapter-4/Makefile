@@ -27,4 +27,8 @@ write_with_holes:
 write_with_holes.o:
 	./exercises/write_with_holes.o
 
-.PHONY: seek_io seek_io.o copy copy.o 4-1 4-1.o 4-2 4-2.o write_with_holes write_with_holes.o
+.PHONY: seek_io seek_io.o \
+	copy copy.o \
+	4-1 4-1.o \
+	4-2 4-2.o \
+	write_with_holes write_with_holes.o
