@@ -26,4 +26,9 @@ open_large_file-lfs:
 open_large_file.o:
 	./open_large_file.o $(ARGS)
 
-.PHONY: dup_fd dup_fd.o t_readv t_readv.o create_file create_file.o open_large_file open_large_file.o
+cat_offset:
+	$(CC) cat_offset.c -o cat_offset.o $(error_functions) $(get_num)
+cat_offset.o:
+	./cat_offset.o $(ARGS)
+
+.PHONY: dup_fd dup_fd.o t_readv t_readv.o create_file create_file.o open_large_file open_large_file.o cat_offset cat_offset.o
