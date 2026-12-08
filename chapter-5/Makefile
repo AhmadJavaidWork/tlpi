@@ -46,6 +46,11 @@ cat_offset.o:
 5-3.o:
 	./exercises/5-3.o $(ARGS)
 
+5-4:
+	$(CC) exercises/5-4.c -o exercises/5-4.o $(error_functions)
+5-4.o:
+	./exercises/5-4.o
+
 .PHONY: dup_fd dup_fd.o \
 	t_readv t_readv.o \
 	create_file create_file.o \
@@ -53,4 +58,5 @@ cat_offset.o:
 	cat_offset cat_offset.o \
 	5-1 5-1.o \
 	5-2 5-2.o \
-	5-3 5-3.o
+	5-3 5-3.o \
+	5-4 5-4.o
