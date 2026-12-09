@@ -7,7 +7,8 @@ int main() {
         errExit("open");
     }
 
-    char buf[10];
+#define BUF_SIZE 10
+    char buf[BUF_SIZE];
     ssize_t numRead;
     while ((numRead = read(fd, buf, 10)) > 0) {
         int j = 0;
