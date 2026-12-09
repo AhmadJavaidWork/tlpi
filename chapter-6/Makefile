@@ -26,8 +26,15 @@ argmax:
 argmax.o:
 	./argmax.o
 
+environ:
+	$(CC) environ.c -o environ.o $(error_functions)
+environ.o:
+	./environ.o
+
+
 .PHONY: process_id process_id.o \
 	process_segments process_segments.o \
 	page_size page_size.o \
 	cmdline cmdline.o \
-	argmax argmax.o
+	argmax argmax.o \
+	environ environ.o
