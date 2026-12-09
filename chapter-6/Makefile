@@ -16,6 +16,12 @@ page_size:
 page_size.o:
 	./page_size.o
 
+cmdline:
+	$(CC) cmdline.c -o cmdline.o $(error_functions)
+cmdline.o:
+	./cmdline.o $(ARGS)
+
 .PHONY: process_id process_id.o \
 	process_segments process_segments.o \
-	page_size page_size.o
+	page_size page_size.o \
+	cmdline cmdline.o
