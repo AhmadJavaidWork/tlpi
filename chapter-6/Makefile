@@ -11,5 +11,11 @@ process_segments:
 process_segments.o:
 	./process_segments.o
 
+page_size:
+	$(CC) page_size.c -o page_size.o $(error_functions)
+page_size.o:
+	./page_size.o
+
 .PHONY: process_id process_id.o \
-	process_segments process_segments.o
+	process_segments process_segments.o \
+	page_size page_size.o
