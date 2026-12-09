@@ -17,11 +17,17 @@ page_size.o:
 	./page_size.o
 
 cmdline:
-	$(CC) cmdline.c -o cmdline.o $(error_functions)
+	$(CC) cmdline.c -o cmdline.o
 cmdline.o:
 	./cmdline.o $(ARGS)
+
+argmax:
+	$(CC) argmax.c -o argmax.o $(error_functions)
+argmax.o:
+	./argmax.o
 
 .PHONY: process_id process_id.o \
 	process_segments process_segments.o \
 	page_size page_size.o \
-	cmdline cmdline.o
+	cmdline cmdline.o \
+	argmax argmax.o
