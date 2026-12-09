@@ -31,10 +31,15 @@ environ:
 environ.o:
 	./environ.o
 
+setjmp_vars:
+	$(CC) setjmp_vars.c -o setjmp_vars.o $(ARGS)
+setjmp_vars.o:
+	./setjmp_vars.o
 
 .PHONY: process_id process_id.o \
 	process_segments process_segments.o \
 	page_size page_size.o \
 	cmdline cmdline.o \
 	argmax argmax.o \
-	environ environ.o
+	environ environ.o \
+	setjmp_vars setjmp_vars.o
