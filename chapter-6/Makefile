@@ -41,6 +41,11 @@ setjmp_vars.o:
 6-1.o:
 	./exercises/6-1.o
 
+6-2:
+	$(CC) exercises/6-2.c -o exercises/6-2.o $(ARGS)
+6-2.o:
+	./exercises/6-2.o
+
 .PHONY: process_id process_id.o \
 	process_segments process_segments.o \
 	page_size page_size.o \
@@ -48,4 +53,5 @@ setjmp_vars.o:
 	argmax argmax.o \
 	environ environ.o \
 	setjmp_vars setjmp_vars.o \
-	6-1 6-1.o
+	6-1 6-1.o \
+	6-2 6-2.o
