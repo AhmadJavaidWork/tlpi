@@ -42,7 +42,7 @@ int main() {
 
     dup_2 = dup_2fn(fd, dup_1 + 1);
     if (dup_2 == -1) {
-        errExit("dup2\n");
+        errExit("dup2");
     }
     printf("dup_2: %d\n", dup_2);
 

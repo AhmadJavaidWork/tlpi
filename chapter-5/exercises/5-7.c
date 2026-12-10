@@ -94,7 +94,7 @@ int main() {
 
     ssize_t numWritten = write_v(fd, w_iov, 3);
     if (numWritten == -1) {
-        errExit("write_v\n");
+        errExit("write_v");
     }
 
     if (lseek(fd, 0, SEEK_SET) == -1) {
@@ -103,7 +103,7 @@ int main() {
 
     ssize_t numRead = read_v(fd, r_iov, 3);
     if (numRead == -1) {
-        errExit("read_v\n");
+        errExit("read_v");
     }
 
     size_t left = numRead;
