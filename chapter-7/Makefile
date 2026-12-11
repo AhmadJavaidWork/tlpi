@@ -7,5 +7,11 @@ free_and_sbrk:
 free_and_sbrk.o:
 	./free_and_sbrk.o $(ARGS)
 
-.PHONY: free_and_sbrk free_and_sbrk.o
+7-1:
+	$(CC) exercises/7-1.c -o exercises/7-1.o $(error_functions) $(get_num)
+7-1.o:
+	./exercises/7-1.o $(ARGS)
+
+.PHONY: free_and_sbrk free_and_sbrk.o \
+	7-1 7-1.o
 
