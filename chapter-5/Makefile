@@ -2,6 +2,11 @@ CC = gcc
 error_functions = ../lib/error_functions.c
 get_num = ../lib/get_num.c
 
+open_flags:
+	$(CC) open_flags.c -o open_flags.o $(error_functions)
+open_flags.o:
+	./open_flags.o $(ARGS)
+
 dup_fd:
 	$(CC) dup_fd.c -o dup_fd.o $(error_functions)
 dup_fd.o:
@@ -66,7 +71,8 @@ cat_offset.o:
 5-7.o:
 	./exercises/5-7.o
 
-.PHONY: dup_fd dup_fd.o \
+.PHONY: open_flags open_flags.o \
+    dup_fd dup_fd.o \
 	t_readv t_readv.o \
 	create_file create_file.o \
 	open_large_file open_large_file.o \
